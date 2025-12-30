@@ -2,19 +2,19 @@
 
 A high-availability, consistent, and fault-tolerant distributed storage system featuring an AI-native management layer via the **Model Context Protocol (MCP)**.
 
-## 🚀 Key Architectural Features
+##  Key Architectural Features
 * **Topology:** 5-node distributed cluster containerized with Docker.
 * **Consistency:** Quorum-based write protocol (N=3, W=2) to ensure data integrity.
 * **Orchestration:** Integrated MCP server allowing LLMs (Claude/Gemini) to inspect health and manage state.
 * **Resilience:** Designed to survive a loss of up to 1 concurrent node failure while maintaining quorum.
 
-## 🛠 Tech Stack
+## Tech Stack
 * **Language:** Python 3.11+
 * **Frameworks:** FastMCP, FastAPI
 * **Infrastructure:** Docker, Docker-Compose
 * **Protocol:** Model Context Protocol (MCP)
 
-## 🚦 Quick Start
+## Quick Start
 
 ### 1. Spin up the cluster:
 ```bash
