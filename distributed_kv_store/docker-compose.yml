@@ -1,0 +1,53 @@
+
+version: '3.8'
+
+services:
+  node-1:
+    build: .
+    ports:
+      - "8001:8000"
+    environment:
+      - NODE_ID=node-1
+      - CLUSTER_NODES=node-1,node-2,node-3,node-4,node-5
+    volumes:
+      - ./data/node-1:/app/data
+
+  node-2:
+    build: .
+    ports:
+      - "8002:8000"
+    environment:
+      - NODE_ID=node-2
+      - CLUSTER_NODES=node-1,node-2,node-3,node-4,node-5
+    volumes:
+      - ./data/node-2:/app/data
+
+  node-3:
+    build: .
+    ports:
+      - "8003:8000"
+    environment:
+      - NODE_ID=node-3
+      - CLUSTER_NODES=node-1,node-2,node-3,node-4,node-5
+    volumes:
+      - ./data/node-3:/app/data
+
+  node-4:
+    build: .
+    ports:
+      - "8004:8000"
+    environment:
+      - NODE_ID=node-4
+      - CLUSTER_NODES=node-1,node-2,node-3,node-4,node-5
+    volumes:
+      - ./data/node-4:/app/data
+
+  node-5:
+    build: .
+    ports:
+      - "8005:8000"
+    environment:
+      - NODE_ID=node-5
+      - CLUSTER_NODES=node-1,node-2,node-3,node-4,node-5
+    volumes:
+      - ./data/node-5:/app/data
